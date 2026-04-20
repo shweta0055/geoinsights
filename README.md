@@ -101,7 +101,6 @@ Go to http://localhost:5173 in your browser.
 
 ## Switching to PostgreSQL (Optional)
 
-In `backend/geoinsights_api/settings.py`, replace the DATABASES block:
 
 ```python
 DATABASES = {
@@ -114,33 +113,29 @@ DATABASES = {
         'PORT': '5432',
     }
 }
-```
 
-Then: `pip install psycopg2-binary` and re-run migrations.
-
----
 
 ## Project Structure
 
 ```
 geoinsights/
 ├── backend/
-│   ├── geoinsights_api/       # Django project settings + URLs
-│   ├── locations/             # App: models, views, serializers
+│   ├── geoinsights_api/      
+│   ├── locations/             
 │   │   └── management/commands/seed_data.py
 │   ├── requirements.txt
 │   └── manage.py
 ├── frontend/
 │   ├── src/
 │   │   ├── components/
-│   │   │   ├── MapView.jsx        # Mapbox GL map
-│   │   │   ├── FilterPanel.jsx    # Search + filters
-│   │   │   ├── LocationList.jsx   # Sidebar list
-│   │   │   ├── StatsPanel.jsx     # Stats dashboard
+│   │   │   ├── MapView.jsx        
+│   │   │   ├── FilterPanel.jsx    
+│   │   │   ├── LocationList.jsx  
+│   │   │   ├── StatsPanel.jsx     
 │   │   │   └── AddLocationModal.jsx
 │   │   ├── App.jsx
-│   │   ├── api.js             # Axios API calls
-│   │   └── constants.js       # Colors, icons, categories
+│   │   ├── api.js             
+│   │   └── constants.js     
 │   └── package.json
 └── README.md
 ```
